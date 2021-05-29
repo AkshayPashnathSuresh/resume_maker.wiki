@@ -17,7 +17,15 @@ default: &default
 DATABASE_HOST=db
 DATABASE_USERNAME=postgres
 DATABASE_PASSWORD=password
-DATABASE_NAME=cv-creator_development
 DATABASE_PORT=5432
 ```
 
+- create a new file `.env.test` for rspec
+- Add the following env variables
+```
+DATABASE_HOST=db
+DATABASE_USERNAME=postgres
+DATABASE_PASSWORD=password
+DATABASE_PORT=5432
+
+```
